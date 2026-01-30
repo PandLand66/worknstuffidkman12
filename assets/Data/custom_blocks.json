@@ -1,0 +1,58 @@
+[
+    {
+        "name": "Dirt",
+        "args": {
+            "tex_x": 48,
+            "tex_y": 0,
+            "collision": true
+        }
+    },
+    {
+        "name": "flower daisy",
+        "args": {
+            "tex_x": 96,
+            "tex_y": 0,
+            "collision": false
+        }
+    },
+    {
+        "name": "pink flower",
+        "args": {
+            "tex_x": 144,
+            "tex_y": 0,
+            "collision": false
+        }
+    },
+    {
+        "name": "leftgrassclose",
+        "args": {
+            "tex_x": 192,
+            "tex_y": 0,
+            "collision": true
+        }
+    },
+    {
+        "name": "bothsideopengrass",
+        "args": {
+            "tex_x": 240,
+            "tex_y": 0,
+            "collision": true
+        }
+    },
+    {
+        "name": "rightsideclosedgrass",
+        "args": {
+            "tex_x": 288,
+            "tex_y": 0,
+            "collision": true
+        }
+    },
+    {
+        "name": "simpleallclosedgrass",
+        "args": {
+            "tex_x": 0,
+            "tex_y": 48,
+            "collision": true
+        }
+    }
+]
